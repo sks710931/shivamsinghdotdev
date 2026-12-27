@@ -242,8 +242,9 @@ export default function App() {
                 <span className="hero__role-bar" /> STAFF SOFTWARE ENGINEER
               </div>
               <p className="hero__intro">
-                I build the shared platforms behind industrial software — <strong>identity, licensing, and the browser
-                products</strong> engineers use to design machines.
+                I own the shared platforms behind industrial software — <strong>identity integrated by 8 products,
+                licensing that automated a 1-hour manual process down to 5 minutes</strong>, and the browser products
+                engineers use to design machines.
               </p>
               <div className="hero__tags">
                 <span>/.NET</span>
@@ -259,6 +260,20 @@ export default function App() {
                   Selected work <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
               </div>
+              <dl className="hero__proof" aria-label="Selected platform outcomes">
+                <div>
+                  <dt>8 products</dt>
+                  <dd>on one shared identity platform, more in the pipeline</dd>
+                </div>
+                <div>
+                  <dt>1h → 5min</dt>
+                  <dd>manual license provisioning, fully automated</dd>
+                </div>
+                <div>
+                  <dt>25,000</dt>
+                  <dd>customers in production rollout scope</dd>
+                </div>
+              </dl>
               <div className="hero__location">
                 <MapPin size={14} aria-hidden="true" /> OPEN TO STAFF / LEAD ROLES · REMOTE: INDIA, APAC, UAE{" "}
                 <span className="hero__tiny-separator">/</span> BASED IN BENGALURU, INDIA
@@ -266,7 +281,7 @@ export default function App() {
             </div>
             <div className="hero__terminal">
               <div className="hero__terminal-caption">
-                <span>01 / INTERACTIVE CONSOLE</span>
+                <span>INTERACTIVE CONSOLE — TRY: HELP</span>
                 <span>● SESSION ACTIVE</span>
               </div>
               <Terminal
@@ -275,7 +290,7 @@ export default function App() {
                 onToggleTheme={() => setTheme((previous) => (previous === "green" ? "amber" : "green"))}
               />
               <div className="hero__terminal-bottom">
-                <span>// NOT A MOCKUP. TYPE SOMETHING.</span>
+                <span>// EXPLORE THE CONSOLE, OR SCROLL FOR THE WORK.</span>
                 <span>↓ KEEP EXPLORING</span>
               </div>
             </div>
@@ -462,7 +477,7 @@ export default function App() {
               ))}
             </div>
             <div className="systems-section__note">
-              <ShieldCheck size={15} aria-hidden="true" /> Architecture-level descriptions only. No private diagrams, metrics, or customer data.
+              <ShieldCheck size={15} aria-hidden="true" /> Architecture-level descriptions only. Customer details and private diagrams omitted.
             </div>
           </div>
         </section>
