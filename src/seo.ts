@@ -5,7 +5,7 @@ export const siteUrl = "https://www.shivamsingh.dev/";
 export const pageTitle = "Shivam Singh — Staff Software Engineer";
 
 export const pageDescription =
-  "Staff Software Engineer in Bengaluru building industrial SaaS, identity, licensing, and application security with .NET, React, and Azure.";
+  "Staff Software Engineer owning identity integrated by 8 products and licensing automation (1 hour to 5 minutes) for industrial SaaS. .NET, React, Azure. Open to Staff/Lead roles, remote India/APAC/UAE.";
 
 const personId = `${siteUrl}#person`;
 const websiteId = `${siteUrl}#website`;

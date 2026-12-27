@@ -310,7 +310,7 @@ export default function App() {
                 <span>01</span>
                 <span className="section__rail-line" /> ABOUT.EXE
               </div>
-              <SectionTitle number="01" label="THE PERSON BEHIND THE CODE" id="about-heading" title="Beyond the syntax" />
+              <SectionTitle number="01" label="ABOUT" id="about-heading" title="Platforms, not one-offs" />
             </div>
             <div className="section__right about-copy">
               <p className="about-copy__lead">
@@ -358,10 +358,10 @@ export default function App() {
             <div className="section__intro">
               <SectionTitle
                 number="02"
-                label="CAPABILITIES / STACK"
+                label="CAPABILITIES"
                 id="expertise-heading"
-                title="What I bring to the table"
-                subtitle="The tools I work with and the responsibilities I’ve taken on across enterprise products."
+                title="Capabilities"
+                subtitle="Architecture, identity, full-stack product engineering, and cloud delivery across enterprise products."
               />
               <div className="section__intro-corner">[ CORE_MODULES: 04 ]</div>
             </div>
@@ -401,9 +401,9 @@ export default function App() {
               </div>
               <SectionTitle
                 number="03"
-                label="CAREER TIMELINE"
+                label="EXPERIENCE"
                 id="experience-heading"
-                title="Built over time"
+                title="Career timeline"
                 subtitle="My roles at Gleason, DealerSocket, and Allscripts, alongside freelance Solidity development."
               />
               <p className="experience-section__hint">// SCROLL THROUGH THE LOGS ↓</p>
@@ -450,10 +450,10 @@ export default function App() {
             <div className="section__intro">
               <SectionTitle
                 number="04"
-                label="SELECTED PLATFORMS"
+                label="SELECTED WORK"
                 id="systems-heading"
-                title="What I’ve worked on"
-                subtitle="Four platforms from my work at Gleason, covering browser-based engineering, licensing, shared identity, and governed AI."
+                title="Selected platforms"
+                subtitle="Four Gleason platforms: identity integrated by 8 products, licensing automation from 1 hour to 5 minutes, browser-based engineering SaaS in internal beta, and governed AI in active development."
               />
               <div className="section__intro-corner">[ SYSTEMS: 04 ]</div>
             </div>
