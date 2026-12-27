@@ -74,19 +74,19 @@ export const skillGroups: readonly SkillGroup[] = [
     id: "02",
     title: "Identity & application security",
     description: "Shared sign-on and access control for enterprise applications, covering browser clients, backend services, and protected APIs.",
-    skills: ["OpenIddict", "ASP.NET Core Identity", "OAuth 2.0", "OpenID Connect / PKCE", "JWT", "SSO", "Roles & claims", "MFA / TOTP", "WebAuthn / FIDO2", "Passkeys"],
+    skills: ["OpenIddict", "ASP.NET Core Identity", "OAuth 2.0", "OpenID Connect / PKCE", "JWT", "SSO", "Roles & claims", "MFA / TOTP", "WebAuthn / FIDO2", "Passkeys", "TPM hardware attestation", "DPoP / mTLS"],
   },
   {
     id: "03",
     title: "Full-stack product engineering",
     description: "I build across the browser, API, and database, with C#/.NET and React as my main tools.",
-    skills: ["C# / .NET 8 / .NET 9", "ASP.NET Core / Web API", "React / Redux", "TypeScript / JavaScript", "Angular", "HTML / CSS", "Blazor", "Entity Framework Core", "SQL Server / T-SQL", "VB.NET / VB6", "ASP.NET Web Forms", "Crystal Reports"],
+    skills: ["C# / .NET 8 / .NET 9", "ASP.NET Core / Web API", "React / Redux", "TypeScript / JavaScript", "Angular", "Blazor", "Entity Framework Core", "SQL Server / T-SQL"],
   },
   {
     id: "04",
     title: "Cloud, data & applied AI",
     description: "Cloud delivery, distributed caching, industrial integrations, and agent workflows with governance and human approval built in.",
-    skills: ["Microsoft Azure", "Azure SQL / Key Vault", "Azure DevOps / Container Registry", "Application Insights", "Docker", "Redis", "PostgreSQL / pgvector", "Microsoft.Extensions.AI", "MQTT / Mosquitto", "SAP OData", "xUnit / unit & integration testing", "NuGet"],
+    skills: ["Microsoft Azure", "Azure Service Bus", "Azure SQL / Key Vault", "Azure DevOps / Container Registry", "Application Insights", "Docker", "Redis", "PostgreSQL / pgvector", "Microsoft.Extensions.AI", "MQTT / Mosquitto", "SAP OData", "xUnit / unit & integration testing"],
   },
 ];
 
@@ -129,9 +129,9 @@ export const career: readonly CareerEntry[] = [
     company: "Freelance",
     title: "Freelance Solidity Developer",
     highlights: [
-      "Develop and experiment with Solidity-based smart contracts and blockchain applications.",
-      "Work on contract logic, integration patterns and blockchain-focused proof-of-concepts.",
-      "Explore practical use cases around decentralized applications and token-based systems.",
+      "Developed and experimented with Solidity-based smart contracts and blockchain applications.",
+      "Worked on contract logic, integration patterns, and blockchain-focused proofs of concept.",
+      "Explored practical use cases around decentralized applications and token-based systems.",
     ],
     tags: ["Solidity", "Smart Contracts", "Web3", "Blockchain"],
   },
@@ -143,7 +143,7 @@ export const career: readonly CareerEntry[] = [
     highlights: [
       "Worked as a Full Stack Developer within the CRM Engineering team, contributing to the development of DealerSocket Blackbird CRM for automotive dealerships.",
       "Developed application functionality across frontend and backend technologies using React, Angular, TypeScript, .NET and .NET Core.",
-      "Collaborated within the product engineering team on ongoing CRM development and feature delivery.",
+      "Served as Scrum Master for planning, refinement, reviews, and retrospectives; earned multiple Star of the Month awards for rapid React adoption and CRM delivery.",
     ],
     tags: ["React", "Angular", "TypeScript", ".NET", ".NET Core"],
   },
@@ -170,7 +170,7 @@ export const career: readonly CareerEntry[] = [
       "Supported the development team with requirement analysis, coding, debugging and unit testing.",
       "Assisted in preparing technical documentation and participated in code/design discussions.",
       "Contributed to sprint activities, product demonstrations and investigation of development issues.",
-      "Worked on POCs and spike tasks to explore technical solutions.",
+      "Worked on proofs of concept and spike tasks to explore technical solutions. Later received the Allscripts Spot Award and CLEAR Award and contributed to the Innovation Champions Club.",
     ],
     tags: [],
   },
