@@ -42,13 +42,13 @@ export const portfolio = {
   linkedin: "https://www.linkedin.com/in/sks71093/",
   github: "https://github.com/sks710931",
   summary:
-    "I’m a Staff Software Engineer with nearly ten years of experience building and modernising enterprise products. At Gleason, I lead five engineers and help shape our industrial SaaS, identity, licensing, and governed AI platforms. I’m still hands-on with design, implementation, code reviews, and troubleshooting.",
+    "I’m a Staff Software Engineer with nearly ten years of experience building and modernizing enterprise products. At Gleason, I lead five engineers and help shape our industrial SaaS, identity, licensing, and governed AI platforms. I’m still hands-on with design, implementation, code reviews, and troubleshooting.",
   philosophy:
     "I focus on clear API boundaries, shared identity and licensing services, and software the team can maintain. I work through design trade-offs with engineers and stay involved when production issues need attention.",
   education: {
     institution: "Annamalai University, Tamil Nadu",
     degree: "Bachelor of Engineering in Computer Science and Engineering",
-    years: "2012 — 2016 · CGPA 7.7/10",
+    years: "2012 — 2016",
   },
   resumeUrl: "/resume.pdf",
   languages: ["English", "Hindi"],
@@ -68,7 +68,7 @@ export const skillGroups: readonly SkillGroup[] = [
     id: "01",
     title: "Architecture & technical leadership",
     description: "I turn product requirements into API contracts and delivery plans, and help engineers work through design decisions and production problems.",
-    skills: ["Application architecture", "Platform engineering", "REST APIs", "Enterprise integration", "Code reviews", "Mentoring", "Agile delivery", "Legacy modernisation"],
+    skills: ["Application architecture", "Platform engineering", "REST APIs", "Enterprise integration", "Code reviews", "Mentoring", "Agile delivery", "Legacy modernization"],
   },
   {
     id: "02",
@@ -139,7 +139,7 @@ export const career: readonly CareerEntry[] = [
     period: "NOVEMBER 2019 — AUGUST 2021",
     company: "DealerSocket",
     title: "Software Engineer",
-    location: "Bangalore",
+    location: "Bengaluru",
     highlights: [
       "Worked as a Full Stack Developer within the CRM Engineering team, contributing to the development of DealerSocket Blackbird CRM for automotive dealerships.",
       "Developed application functionality across frontend and backend technologies using React, Angular, TypeScript, .NET and .NET Core.",
@@ -190,7 +190,7 @@ export const systemAreas: readonly SystemArea[] = [
     label: "LICENSING",
     heading: "KISSsoft License Manager",
     description:
-      "I built the service that manages how KISSsoft licences are used across desktop and cloud applications. The design keeps live licence activity in Redis and customer entitlements in SQL Server, with administration in Blazor. My work covered the licence lifecycle, access control, and deployment support.",
+      "I built the service that manages how KISSsoft licenses are used across desktop and cloud applications. The design keeps live license activity in Redis and customer entitlements in SQL Server, with administration in Blazor. My work covered the license lifecycle, access control, and deployment support.",
     stack: ["C#", "ASP.NET Core", "Blazor", "Redis", "SQL Server"],
   },
   {

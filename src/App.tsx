@@ -296,7 +296,7 @@ export default function App() {
               </p>
               <p>
                 Before Gleason, I built automotive CRM features at DealerSocket and served as Scrum Master. I started
-                at Allscripts, working on healthcare practice-management software and modernising selected legacy
+                at Allscripts, working on healthcare practice-management software and modernizing selected legacy
                 features with React, Angular, .NET Core, Docker, and Azure SQL.
               </p>
               <div className="about-copy__quote">
