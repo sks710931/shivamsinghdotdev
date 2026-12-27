@@ -65,7 +65,7 @@ function getCommandResponse(command: string): string | null {
     case "help":
       return helpText;
     case "whoami":
-      return `${portfolio.name}\n${portfolio.role} · Gleason · ${portfolio.location}\nLeading 5 engineers · .NET / C# · React · Azure\nIndustrial SaaS, identity, licensing, governed AI.`;
+      return `${portfolio.name}\n${portfolio.role} · Gleason · ${portfolio.location}\nIdentity platform: 8 products · .NET / C# · React · Azure\nIndustrial SaaS, identity, licensing, governed AI.`;
     case "about":
       return portfolio.summary;
     case "skills":

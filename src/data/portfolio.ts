@@ -42,7 +42,7 @@ export const portfolio = {
   linkedin: "https://www.linkedin.com/in/sks71093/",
   github: "https://github.com/sks710931",
   summary:
-    "I’m a Staff Software Engineer with nearly ten years of experience building and modernizing enterprise products. At Gleason, I lead five engineers and help shape our industrial SaaS, identity, licensing, and governed AI platforms. I’m still hands-on with design, implementation, code reviews, and troubleshooting.",
+    "I’m a Staff Software Engineer with 10 years of experience building and modernizing enterprise products. At Gleason, I own the shared identity platform integrated by 8 products, the licensing platform that cut manual license provisioning from 1 hour to 5 minutes, and contribute to browser-based engineering SaaS and governed AI. I stay hands-on with architecture, implementation, code reviews, and production troubleshooting.",
   philosophy:
     "I focus on clear API boundaries, shared identity and licensing services, and software the team can maintain. I work through design trade-offs with engineers and stay involved when production issues need attention.",
   education: {
@@ -99,11 +99,11 @@ export const career: readonly CareerEntry[] = [
     location: "Bengaluru",
     highlights: [
       "Architect and build secure, distributed enterprise applications across .NET, React and Azure, spanning cloud and customer-hosted environments.",
-      "Drive system design across identity, authentication, authorization and application security, including OAuth 2.0/OIDC, OpenIddict and hardware-backed device identity using TPM.",
+      "Own the shared identity platform integrated by 8 products (more in the pipeline), replacing 3 product-specific login implementations; the remaining products were designed and delivered on the shared platform. Currently serving internal users ahead of production rollout to up to 25,000 customers. Covers OAuth 2.0/OIDC, OpenIddict, MFA, passkeys, and hardware-backed device identity using TPM.",
       "Design scalable asynchronous architectures using Azure Service Bus, distributed workers and stateful processing workflows, including systems that require long-running sessions and callbacks.",
       "Work across application and infrastructure boundaries to solve scalability, reliability and deployment challenges in complex engineering software platforms.",
       "Provide technical direction through architecture reviews, design discussions, code reviews and implementation guidance across multiple components and services.",
-      "Explore and integrate AI-assisted engineering and LLM-based capabilities where they provide practical value while maintaining deterministic validation and sound engineering practices.",
+      "Contribute to GEMS AI, a governed agentic AI platform in active development, covering approval gates, audit trails, and resilient long-running agent workflows.",
     ],
     tags: [".NET / C#", "React", "TypeScript", "Azure", "Azure Service Bus", "SQL Server", "Redis", "Docker", "OAuth/OIDC", "OpenIddict", "TPM", "CI/CD"],
     isCurrent: true,
@@ -182,7 +182,7 @@ export const systemAreas: readonly SystemArea[] = [
     label: "INDUSTRIAL SAAS",
     heading: "KISSsoft SaaS Platform",
     description:
-      "I help bring KISSsoft’s engineering calculations from the desktop into a browser-based product. I work with domain specialists to translate complex calculation workflows into browser features, connecting them to .NET services through clear APIs. My work spans the React frontend, backend integration, and shared sign-in.",
+      "Bringing KISSsoft’s engineering calculations from the desktop into a browser-based product, currently in internal beta. I work with domain specialists to translate complex calculation workflows into browser features, connecting them to .NET services through clear APIs. My work spans the React frontend, backend integration, and shared sign-in.",
     stack: ["React", "Redux", "ASP.NET Core", "EF Core", "SQL Server"],
   },
   {
@@ -190,7 +190,7 @@ export const systemAreas: readonly SystemArea[] = [
     label: "LICENSING",
     heading: "KISSsoft License Manager",
     description:
-      "I built the service that manages how KISSsoft licenses are used across desktop and cloud applications. The design keeps live license activity in Redis and customer entitlements in SQL Server, with administration in Blazor. My work covered the license lifecycle, access control, and deployment support.",
+      "I built the service that manages how KISSsoft licenses are used across desktop and cloud applications, currently serving 200+ internal users ahead of a staged customer rollout with potential reach of 25,000 customers. It fully automated manual license provisioning, cutting it from 1 hour to 5 minutes. Live license activity sits in Redis, customer entitlements in SQL Server, with administration in Blazor.",
     stack: ["C#", "ASP.NET Core", "Blazor", "Redis", "SQL Server"],
   },
   {
@@ -198,7 +198,7 @@ export const systemAreas: readonly SystemArea[] = [
     label: "APPLICATION SECURITY",
     heading: "Application security",
     description:
-      "I built shared sign-in and access control for Gleason applications, covering users, services, multi-factor authentication, and passkeys. I’m also building a harness that establishes an identity for each client installation using a TPM-backed, non-exportable private key. This work brings together hardware attestation, TPM manufacturer endorsement-key (EK) CA validation, DPoP, and mutual TLS (mTLS) to tie authentication to proof of key possession.",
+      "Shared sign-in and access control integrated by 8 Gleason products, with more in the pipeline. It replaced 3 product-specific login implementations, and the remaining products were designed and delivered on the shared platform. Currently serving internal users ahead of production rollout to up to 25,000 customers, covering users, services, multi-factor authentication, and passkeys. I’m also building installation identity using a TPM-backed, non-exportable private key, with hardware attestation, TPM manufacturer endorsement-key (EK) CA validation, DPoP, and mutual TLS (mTLS).",
     stack: ["OpenIddict", ".NET 9", "OpenID Connect", "WebAuthn / FIDO2", "TPM", "Hardware attestation", "EK CA validation", "DPoP", "mTLS"],
   },
   {
@@ -206,7 +206,7 @@ export const systemAreas: readonly SystemArea[] = [
     label: "GOVERNED AI",
     heading: "GEMS AI",
     description:
-      "I work closely with the Principal Architect on GEMS AI, a platform for industrial operations. My focus was making agent workflows manageable: giving people approval points, recording what happened, and helping long-running tasks recover. I also contributed to connecting business and shop-floor data and turning service definitions into deployable code.",
+      "I work with the Principal Architect on GEMS AI, a governed agentic AI platform for industrial operations, currently in active development. My focus is making agent workflows manageable: human approval points, audit trails, and recovery for long-running tasks. I also contribute to connecting business and shop-floor data and turning service definitions into deployable code.",
     stack: [".NET 8", "Microsoft.Extensions.AI", "MQTT", "PostgreSQL", "SAP OData"],
   },
 ];
