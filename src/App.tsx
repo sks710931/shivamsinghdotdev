@@ -247,8 +247,8 @@ export default function App() {
                 </a>
               </div>
               <div className="hero__location">
-                <MapPin size={14} aria-hidden="true" /> BASED IN BENGALURU, INDIA{" "}
-                <span className="hero__tiny-separator">/</span> WORKING ACROSS THE STACK
+                <MapPin size={14} aria-hidden="true" /> OPEN TO STAFF / LEAD ROLES · REMOTE: INDIA, APAC, UAE{" "}
+                <span className="hero__tiny-separator">/</span> BASED IN BENGALURU, INDIA
               </div>
             </div>
             <div className="hero__terminal">
@@ -314,7 +314,7 @@ export default function App() {
                 </div>
                 <div>
                   <span>NOW</span>
-                  <strong>Leading 5 engineers</strong>
+                  <strong>Identity platform · 8 products</strong>
                 </div>
                 <div>
                   <span>LANGUAGES</span>
@@ -488,8 +488,7 @@ export default function App() {
                   problem to solve<span>?</span>
                 </h2>
                 <p>
-                  Always interested in thoughtful conversations around architecture, distributed systems, security, and
-                  applied AI.
+                  Open to Staff / Technical Lead roles in platform, identity, and industrial SaaS. Remote across India, APAC, and UAE.
                 </p>
                 <div className="contact-panel__actions">
                   <a className="button button--dark" href={`mailto:${portfolio.email}`}>
@@ -504,7 +503,7 @@ export default function App() {
               <address className="contact-panel__bottom">
                 <a href={`mailto:${portfolio.email}`}>MAILTO::{portfolio.email}</a>
                 <a href="tel:+918840330669">TEL::{portfolio.phone}</a>
-                <span>STATUS::READY_TO_CONNECT</span>
+                <span>STATUS::OPEN_TO_STAFF_LEAD_ROLES</span>
               </address>
             </div>
           </div>
