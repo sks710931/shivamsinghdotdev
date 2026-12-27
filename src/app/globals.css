@@ -313,7 +313,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
   .header-nav { display: none; }
   .site-header__actions { gap: 9px; }
   .header-contact { padding: 0 11px; gap: 5px; min-height: 44px; font-size: 11px; }
-  .palette-button { width: 44px; height: 44px; }
+  .palette-button { display: none; }
   .mobile-menu-toggle { width: 44px; height: 44px; display: grid; place-items: center; background: transparent; color: var(--accent); border: 1px solid var(--line); border-radius: 4px; }
   .mobile-nav { display: grid; padding: 7px 18px 16px; background: #0f1a13; border-top: 1px solid var(--line); }
   .mobile-nav a { background: transparent; color: #dfebdd; border: 0; border-bottom: 1px solid #304338; padding: 17px 0; text-align: left; display: flex; align-items: center; gap: 16px; font: 13px var(--mono); }
