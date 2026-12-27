@@ -91,7 +91,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .site-header__actions { display: flex; align-items: center; gap: 15px; }
 .palette-button { background: transparent; width: 37px; height: 37px; border: 1px solid var(--line); border-radius: 6px; display: grid; place-items: center; color: var(--muted); }
 .palette-button:hover { border-color: var(--accent); color: var(--accent); }
-.header-contact { background: var(--accent); color: #142015; font-family: var(--mono); font-weight: 700; font-size: 11px; letter-spacing: .03em; min-height: 38px; border: 1px solid var(--accent); display: flex; align-items: center; gap: 14px; padding: 0 16px; border-radius: 3px; transition: transform .2s, box-shadow .2s; }
+.header-contact { white-space: nowrap; flex: none; background: var(--accent); color: #142015; font-family: var(--mono); font-weight: 700; font-size: 11px; letter-spacing: .03em; min-height: 38px; border: 1px solid var(--accent); display: flex; align-items: center; gap: 14px; padding: 0 16px; border-radius: 3px; transition: transform .2s, box-shadow .2s; }
 .header-contact:hover, .button--primary:hover { transform: translateY(-2px); box-shadow: 0 9px 28px rgba(var(--accent-rgb), .13); }
 .mobile-menu-toggle, .mobile-nav { display: none; }
 .system-strip { padding: 20px 0 18px; display: flex; justify-content: space-between; align-items: center; border-bottom: 1px solid #27362e; font-family: var(--mono); font-size: 11px; color: var(--muted2); letter-spacing: .055em; }
@@ -117,7 +117,10 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .button--primary { color: #102019; background: var(--accent); border-color: var(--accent); }
 .button--secondary { color: #c5d2c8; background: #111a16; border-color: #33483b; }
 .button--secondary:hover { border-color: var(--accent); }
-.hero__location { margin-top: 36px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 11px var(--mono); color: #a7bca9; letter-spacing: .025em; }
+.hero__proof { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; margin-top: 38px; padding-top: 22px; border-top: 1px solid #2b4232; }
+.hero__proof dt { font-family: var(--display); font-size: clamp(24px, 2.4vw, 34px); font-weight: 700; letter-spacing: -0.03em; color: var(--accent); line-height: 1; }
+.hero__proof dd { margin-top: 8px; font-size: 12.5px; line-height: 1.45; color: #b7c6ba; }
+.hero__location { margin-top: 26px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font: 11px var(--mono); color: #a7bca9; letter-spacing: .025em; }
 .hero__tiny-separator { color: #465b4c; padding: 0 5px; }
 .hero__terminal { min-width: 0; transform: translateY(-4px); }
 .hero__terminal-caption { font: 11px var(--mono); color: #a7bca9; letter-spacing: .07em; display: flex; justify-content: space-between; margin-bottom: 14px; }
@@ -305,7 +308,7 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
   html { scroll-padding-top: 60px; }
   .container { width: calc(100% - 36px); }
   .site-header__inner { min-height: 68px; }
-  .site-logo { font-size: 15px; }
+  .site-logo { font-size: 14px; }
   .site-logo__symbol { width: 29px; height: 29px; }
   .header-nav { display: none; }
   .site-header__actions { gap: 9px; }
@@ -317,8 +320,8 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
   .mobile-nav a span { color: var(--accent); font-size: 10px; }
   .mobile-nav a svg { margin-left: auto; }
   .system-strip { padding: 17px 0; font-size: 11px; }
-  .system-strip__middle, .system-strip > span:last-child { display: none; }
-  .hero { padding: 65px 0 55px; gap: 66px; }
+  .system-strip > .system-strip__middle, .system-strip > span:last-child { display: none; }
+  .hero { padding: 36px 0 48px; gap: 48px; }
   .hero__eyebrow { font-size: 10px; margin-bottom: 21px; }
   .hero h1 { margin-left: -4px; font-size: clamp(65px, 15.3vw, 104px); letter-spacing: -.09em; }
   .hero__intro { font-size: 16px; }
@@ -384,3 +387,8 @@ button:focus-visible, a:focus-visible, input:focus-visible { outline: 2px solid 
 .not-found p { color: var(--muted); line-height: 1.6; }
 .not-found a { color: var(--accent); }
 .not-found__code { font-family: var(--mono); letter-spacing: .08em; color: var(--accent); font-size: 12px; }
+
+@media (max-width: 640px) {
+  .hero__proof { grid-template-columns: 1fr; gap: 14px; margin-top: 30px; }
+  .hero__proof dd { max-width: 42ch; }
+}
