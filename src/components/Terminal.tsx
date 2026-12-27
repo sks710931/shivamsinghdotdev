@@ -15,23 +15,6 @@ interface TerminalProps {
   readonly onToggleTheme: () => void;
 }
 
-const commands = [
-  "help",
-  "whoami",
-  "about",
-  "skills",
-  "experience",
-  "systems",
-  "education",
-  "contact",
-  "linkedin",
-  "github",
-  "resume",
-  "theme",
-  "ls",
-  "clear",
-];
-
 const sectionLookup: Readonly<Record<string, NavId>> = {
   about: "about",
   skills: "expertise",
@@ -57,7 +40,7 @@ const helpText = [
   "  ls          list portfolio sections",
   "  clear       clear terminal output",
   "",
-  "TIP: use ↑/↓ for command history and Tab to autocomplete.",
+  "TIP: use up/down arrows for command history.",
 ].join("\n");
 
 function getCommandResponse(command: string): string | null {
@@ -165,14 +148,6 @@ export function Terminal({ onNavigate, theme, onToggleTheme }: TerminalProps) {
       const index = historyIndex + 1;
       setHistoryIndex(index >= history.length ? null : index);
       setValue(index >= history.length ? "" : (history[index] ?? ""));
-    } else if (event.key === "Tab") {
-      const match = commands.find(
-        (command) => command.startsWith(value.toLowerCase()) && command !== value.toLowerCase(),
-      );
-      if (match) {
-        event.preventDefault();
-        setValue(match);
-      }
     } else if (event.key.toLowerCase() === "l" && event.ctrlKey) {
       event.preventDefault();
       setEntries([]);

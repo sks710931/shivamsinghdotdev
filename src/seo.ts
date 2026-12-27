@@ -51,8 +51,6 @@ export const jsonLd = {
       description: portfolio.summary,
       url: siteUrl,
       image: socialImage,
-      email: `mailto:${portfolio.email}`,
-      telephone: "+918840330669",
       address: {
         "@type": "PostalAddress",
         addressLocality: "Bengaluru",

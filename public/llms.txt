@@ -2,7 +2,7 @@
 
 > Staff Software Engineer in Bengaluru, India. Canonical portfolio: https://www.shivamsingh.dev/
 
-Shivam Kumar Singh is a Staff Software Engineer at Gleason Corporation. He builds industrial SaaS, shared identity and application security, software licensing, and governed AI systems with .NET, React, and Azure.
+Shivam Kumar Singh is a Staff Software Engineer at Gleason Corporation specializing in platform engineering, enterprise identity, software licensing, and industrial SaaS with .NET, React, and Azure. He owns a shared identity platform integrated by 8 products and a licensing platform that automated manual license provisioning from 1 hour to 5 minutes. Open to Staff / Technical Lead roles, remote across India, APAC, and UAE.
 
 ## Canonical
 
