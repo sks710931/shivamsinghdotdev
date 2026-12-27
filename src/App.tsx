@@ -154,6 +154,19 @@ export default function App() {
             >
               work
             </a>
+            <a href={portfolio.resumeUrl} target="_blank" rel="noopener noreferrer">
+              resume
+            </a>
+            <a href={portfolio.linkedin} target="_blank" rel="me noopener noreferrer">
+              linkedin
+            </a>
+            <a
+              href="#contact"
+              aria-current={active === "contact" ? "location" : undefined}
+              onClick={(event) => followSection(event, "contact")}
+            >
+              contact
+            </a>
           </nav>
           <div className="site-header__actions">
             <button
@@ -239,11 +252,11 @@ export default function App() {
                 <span>/SECURITY</span>
               </div>
               <div className="hero__actions">
-                <a className="button button--primary" href="#systems" onClick={(event) => followSection(event, "systems")}>
-                  Explore my work <ArrowUpRight size={17} aria-hidden="true" />
+                <a className="button button--primary" href={portfolio.resumeUrl} target="_blank" rel="noopener noreferrer">
+                  View resume (PDF) <Download size={16} aria-hidden="true" />
                 </a>
-                <a className="button button--secondary" href={portfolio.resumeUrl} target="_blank" rel="noopener noreferrer">
-                  Download resume <Download size={16} aria-hidden="true" />
+                <a className="button button--secondary" href="#systems" onClick={(event) => followSection(event, "systems")}>
+                  Selected work <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
               </div>
               <div className="hero__location">
@@ -392,7 +405,7 @@ export default function App() {
                   </div>
                   <h3>{entry.title}</h3>
                   <div className="career-item__company">
-                    {entry.company} {entry.location && <span>↗ {entry.location}</span>}
+                    {entry.company} {entry.location && <span>· {entry.location}</span>}
                   </div>
                   {entry.description && <p>{entry.description}</p>}
                   <ul className="career-item__points">
@@ -436,7 +449,6 @@ export default function App() {
                     <span>
                       {area.index} / {String(systemAreas.length).padStart(2, "0")}
                     </span>
-                    <ArrowUpRight size={20} aria-hidden="true" />
                   </div>
                   <span className="system-card__label">{area.label}</span>
                   <h3>{area.heading}</h3>
