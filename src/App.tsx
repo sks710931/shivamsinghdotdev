@@ -260,20 +260,6 @@ export default function App() {
                   Selected work <ArrowUpRight size={17} aria-hidden="true" />
                 </a>
               </div>
-              <dl className="hero__proof" aria-label="Selected platform outcomes">
-                <div>
-                  <dt>8 products</dt>
-                  <dd>on one shared identity platform, more in the pipeline</dd>
-                </div>
-                <div>
-                  <dt>1h → 5min</dt>
-                  <dd>manual license provisioning, fully automated</dd>
-                </div>
-                <div>
-                  <dt>25,000</dt>
-                  <dd>customers in production rollout scope</dd>
-                </div>
-              </dl>
               <div className="hero__location">
                 <MapPin size={14} aria-hidden="true" /> OPEN TO STAFF / LEAD ROLES · REMOTE: INDIA, APAC, UAE{" "}
                 <span className="hero__tiny-separator">/</span> BASED IN BENGALURU, INDIA
